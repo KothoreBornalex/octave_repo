@@ -1,0 +1,12 @@
+
+Exo 1:
+
+2)
+"C" n'est pas un produit scalaire car elle a pour valeurs propres (2 ; -1) 
+donc elle n'est pas definie positive.
+
+"A" et "B" sont des produits scalaires car elles ont pour valeurs propres (2 ; 1) et (2 ; 0).
+Donc ces formes sont definies positives.
+
+3) Sur les extremums du graph (en haut et en bas).
+
