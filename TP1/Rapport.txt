@@ -10,3 +10,11 @@ Donc ces formes sont definies positives.
 
 3) Sur les extremums du graph (en haut et en bas).
 
+
+Exo2:
+
+2) Les matrices A, B et C sont bien orthonormees avec les matrices PA, PB, PC etant des matrices identities.
+
+4)les matrices PA, PB, PC etant des matrices identities.
+
+4) 
